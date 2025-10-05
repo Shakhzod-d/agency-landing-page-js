@@ -11,3 +11,4 @@ showcaseHeader.classList.toggle("hide")
 downArrow.classList.toggle("hide")
 
 })
+// for teaching purpose
